@@ -123,8 +123,3 @@ The dataset will be manually reviewed and annotated to support reliable retrieva
 | Deployment           | Docker                    |
 
 ---
-
-**Project ID:** MP-03.5
-**Department:** Artificial Intelligence and Data Science
-**Institution:** Sanjivani University
-**Academic Year:** 2026–27
